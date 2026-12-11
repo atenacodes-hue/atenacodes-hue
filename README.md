@@ -43,6 +43,7 @@ I'm interested in the world of technology, programming, and creative digital exp
 ![CSS3](https://img.shields.io/badge/CSS3-10243B?style=for-the-badge&logo=css3&logoColor=83A9CC)
 ![JavaScript](https://img.shields.io/badge/JavaScript-10243B?style=for-the-badge&logo=javascript&logoColor=F0DB8B)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-1C4264?style=for-the-badge&logo=tailwindcss&logoColor=EAF4FF)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-10243B?style=for-the-badge&logo=bootstrap&logoColor=A9B8E8)
 
 </div>
 
@@ -94,7 +95,7 @@ I'm interested in the world of technology, programming, and creative digital exp
 |:---|:---|
 | Web Design | Modern & Responsive UI |
 | Frontend | HTML, CSS, JavaScript |
-| Styling | Tailwind CSS |
+| Styling | Tailwind CSS & Bootstrap |
 | Backend | PHP |
 | Programming | Python |
 | Version Control | Git & GitHub |
@@ -105,9 +106,9 @@ I'm interested in the world of technology, programming, and creative digital exp
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=atenacodes-hue&show_icons=true&hide_border=true&bg_color=071525&title_color=83A9CC&icon_color=A9C8E5&text_color=EAF4FF&rank_icon=github" />
+<img width="49%" src="https://gitshine.com/api?username=atenacodes-hue&show_icons=true&hide_border=true&bg_color=071525&title_color=83A9CC&icon_color=A9C8E5&text_color=EAF4FF&rank_icon=github" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=atenacodes-hue&layout=compact&hide_border=true&bg_color=071525&title_color=83A9CC&text_color=EAF4FF" />
+<img width="49%" src="https://gitshine.com/api/top-langs?username=atenacodes-hue&layout=compact&hide_border=true&bg_color=071525&title_color=83A9CC&text_color=EAF4FF" />
 
 </div>
 
@@ -134,18 +135,6 @@ I'm interested in the world of technology, programming, and creative digital exp
 </div>
 
 ---
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=atenacodes-hue&show_icons=true&hide_border=true&bg_color=071525&title_color=83A9CC&icon_color=A9C8E5&text_color=EAF4FF" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=atenacodes-hue&layout=compact&hide_border=true&bg_color=071525&title_color=83A9CC&text_color=EAF4FF" />
-
-</div>
 
 ## 🤍 Let's Connect
 
