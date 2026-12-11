@@ -135,6 +135,18 @@ I'm interested in the world of technology, programming, and creative digital exp
 
 ---
 
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=atenacodes-hue&show_icons=true&hide_border=true&bg_color=071525&title_color=83A9CC&icon_color=A9C8E5&text_color=EAF4FF" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=atenacodes-hue&layout=compact&hide_border=true&bg_color=071525&title_color=83A9CC&text_color=EAF4FF" />
+
+</div>
+
 ## 🤍 Let's Connect
 
 <div align="center">
